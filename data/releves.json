@@ -376,5 +376,14 @@
     "date_obs": "2026-12-22T14:45:00Z",
     "station": "K060001001",
     "qualification": "Non qualifiée"
+  },
+  {
+    "date": "2026-12-23",
+    "level": 413.85,
+    "origin": "Automatique",
+    "note": "Hub’Eau/Vigicrues — référence NGF non confirmée ; donnée brute non qualifiée",
+    "date_obs": "2026-12-23T14:35:00Z",
+    "station": "K060001001",
+    "qualification": "Non qualifiée"
   }
 ]
